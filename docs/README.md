@@ -7,6 +7,7 @@ with the documented accuracy limits.
 
 - [Getting started](gettingStarted.md): installation, inputs, common API and live streams.
 - [Choosing an algorithm](choosingAnAlgorithm.md): horizons, work and memory trade-offs.
+- [Releasing streamPAMI](releasing.md) explains how maintainers publish to PyPI.
 - [FPStream](frequentPattern/basic/FPStream.md): approximate tilted-time history.
 - [DSTree](frequentPattern/basic/DSTree.md): exact sliding batch window.
 - [DSTreeMaximal](frequentPattern/maximal/DSTreeMaximal.md): streamPAMI composition, not a published algorithm; exact maximal itemsets over DSTree's sliding window.

@@ -51,21 +51,21 @@ package layout and the same method names, so PAMI users can start without learni
 
 # Documentation and Tutorials
 
-Start with the [documentation index](./docs/README.md) for installation, the
+Start with the [documentation index](https://github.com/UdayLab/streamPAMI/blob/main/docs/README.md) for installation, the
 common API and help choosing an algorithm. Each notebook contains executed
 examples for replaying a dataset and feeding live batches.
 
 | Algorithm | Docs page | Notebook | Colab |
 |---|---|---|---|
-| FPStream | [Documentation](./docs/frequentPattern/basic/FPStream.md) | [Tutorial](./notebooks/frequentPattern/basic/FPStream.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/FPStream.ipynb) |
-| DSTree | [Documentation](./docs/frequentPattern/basic/DSTree.md) | [Tutorial](./notebooks/frequentPattern/basic/DSTree.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/DSTree.ipynb) |
-| LossyCounting | [Documentation](./docs/frequentPattern/basic/LossyCounting.md) | [Tutorial](./notebooks/frequentPattern/basic/LossyCounting.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/LossyCounting.ipynb) |
+| FPStream | [Documentation](https://github.com/UdayLab/streamPAMI/blob/main/docs/frequentPattern/basic/FPStream.md) | [Tutorial](https://github.com/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/FPStream.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/FPStream.ipynb) |
+| DSTree | [Documentation](https://github.com/UdayLab/streamPAMI/blob/main/docs/frequentPattern/basic/DSTree.md) | [Tutorial](https://github.com/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/DSTree.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/DSTree.ipynb) |
+| LossyCounting | [Documentation](https://github.com/UdayLab/streamPAMI/blob/main/docs/frequentPattern/basic/LossyCounting.md) | [Tutorial](https://github.com/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/LossyCounting.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UdayLab/streamPAMI/blob/main/notebooks/frequentPattern/basic/LossyCounting.ipynb) |
 
 ***
 
 # Development Workflow of an Algorithm in streamPAMI
 
-![streamPAMI development, review and release workflow](./images/developmentWorkflowStreamPAMI.png)
+![streamPAMI development, review and release workflow](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/developmentWorkflowStreamPAMI.png)
 
 Every algorithm passes a literature check, brute-force oracle tests after every batch, and
 mutation checks before it is documented. Every change is then independently reviewed in a
@@ -75,7 +75,7 @@ clean environment before it is merged.
 
 # Inputs and Outputs of an Algorithm in streamPAMI
 
-![Inputs and outputs of a streamPAMI algorithm](./images/inputOutputStreamPAMI.png)
+![Inputs and outputs of a streamPAMI algorithm](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/inputOutputStreamPAMI.png)
 
 **Inputs** (example: FP-Stream)
 
@@ -179,11 +179,11 @@ its query threshold also admits candidates below minSup. Runtimes were similar
 to PAMI's at all five settings because the observed ranges overlapped. Its
 peak-memory ranges were below PAMI's at every setting on this laptop.
 
-![FP-Stream and exact FP-growth: final pattern counts](./images/fpstream_patterns.png)
+![FP-Stream and exact FP-growth: final pattern counts](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/fpstream_patterns.png)
 
-![FP-Stream and exact FP-growth: total runtime](./images/fpstream_runtime.png)
+![FP-Stream and exact FP-growth: total runtime](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/fpstream_runtime.png)
 
-![FP-Stream and exact FP-growth: peak memory](./images/fpstream_memory.png)
+![FP-Stream and exact FP-growth: peak memory](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/fpstream_memory.png)
 
 ### DSTree: last three batches
 
@@ -195,18 +195,18 @@ repetitions. Runtimes were similar at minSup 0.006. DSTree was slower at 0.007,
 peak-memory ranges were lower at 0.006–0.008, overlapped PAMI's at 0.009, and
 were higher at 0.010. The CSVs retain every repetition.
 
-![DSTree and exact FP-growth: final pattern counts](./images/dstree_patterns.png)
+![DSTree and exact FP-growth: final pattern counts](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/dstree_patterns.png)
 
-![DSTree and exact FP-growth: total runtime](./images/dstree_runtime.png)
+![DSTree and exact FP-growth: total runtime](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/dstree_runtime.png)
 
-![DSTree and exact FP-growth: peak memory](./images/dstree_memory.png)
+![DSTree and exact FP-growth: peak memory](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/dstree_memory.png)
 
 ### FP-Stream precision and recall
 
 Final recall was 1.0 at every minSup in every repetition. Precision ranged from
 0.8257 to 0.9145; the additional patterns account for the difference from 1.0.
 
-![FP-Stream: final precision and recall against exact FP-growth](./images/fpstream_precision_recall.png)
+![FP-Stream: final precision and recall against exact FP-growth](https://raw.githubusercontent.com/UdayLab/streamPAMI/main/images/fpstream_precision_recall.png)
 
 Reproduce from the repository root with the project's `.venv` activated and the
 `bench` extra installed:
@@ -215,7 +215,7 @@ Reproduce from the repository root with the project's `.venv` activated and the
 python benchmarks/run_benchmarks.py --data benchmarks/data/Transactional_T10I4D100K.csv && python benchmarks/plot_benchmarks.py
 ```
 
-See [benchmarks/README.md](./benchmarks/README.md) for the pilot command, measurement
+See [benchmarks/README.md](https://github.com/UdayLab/streamPAMI/blob/main/benchmarks/README.md) for the pilot command, measurement
 boundaries, machine details, raw CSV results and real console output.
 
 ***
@@ -235,7 +235,11 @@ boundaries, machine details, raw CSV results and real console output.
 
 __Installation__
 
-streamPAMI is not on PyPI yet. Install it from GitHub:
+Install from PyPI once the first release is available.
+
+    pip install streamPAMI
+
+Until then, install from GitHub.
 
     pip install git+https://github.com/UdayLab/streamPAMI.git
 
@@ -383,7 +387,7 @@ reference describes the underlying DSTree.
 
 INSTANT (Mao et al., 2007) maintains maximal frequent itemsets over the whole
 landmark stream with a fixed integer support count. Exact supports are unknown,
-so its output values are `None`; see the [INSTANT documentation](./docs/frequentPattern/maximal/INSTANT.md)
+so its output values are `None`; see the [INSTANT documentation](https://github.com/UdayLab/streamPAMI/blob/main/docs/frequentPattern/maximal/INSTANT.md)
 for the figure typo fixes and notes on the paper's theory.
 
 ### 2. Pattern mining in utility transaction streams
